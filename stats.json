@@ -9,21 +9,21 @@
   },
   "codechef": {
     "handle": "saptarshi010",
-    "rating": 1479,
-    "maxRating": 1479,
-    "stars": "2\u2605",
-    "rank": 27744,
-    "countryRank": 26292,
+    "rating": null,
+    "maxRating": null,
+    "stars": "1\u2605",
+    "rank": null,
+    "countryRank": null,
     "solved": 18
   },
   "leetcode": {
     "handle": "saptarshi_codes",
     "rating": null,
     "contestRank": null,
-    "rank": 489362,
-    "solved": 315,
+    "rank": 485209,
+    "solved": 317,
     "easy": 125,
-    "medium": 156,
-    "hard": 34
+    "medium": 157,
+    "hard": 35
   }
 }
