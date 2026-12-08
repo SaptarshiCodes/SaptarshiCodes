@@ -12,18 +12,18 @@
     "rating": 1501,
     "maxRating": 1501,
     "stars": "2\u2605",
-    "rank": 25758,
-    "countryRank": 24375,
+    "rank": 24802,
+    "countryRank": 23446,
     "solved": 18
   },
   "leetcode": {
     "handle": "saptarshi_codes",
     "rating": null,
     "contestRank": null,
-    "rank": 470500,
-    "solved": 325,
+    "rank": 468538,
+    "solved": 326,
     "easy": 126,
-    "medium": 162,
+    "medium": 163,
     "hard": 37
   }
 }
