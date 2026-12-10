@@ -33,10 +33,10 @@
   <!-- Right stats Row 2 -->
   
   <text x="175" y="122" fill="#AAA8B4" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="8" font-weight="650" letter-spacing="0.5">GLOBAL RANK</text>
-  <text x="175" y="142" fill="#F7F3EA" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="700">#24,802</text>
+  <text x="175" y="142" fill="#F7F3EA" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="700">#25,113</text>
   
   <text x="385" y="122" fill="#AAA8B4" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="8" font-weight="650" letter-spacing="0.5">INDIA RANK</text>
-  <text x="385" y="142" fill="#F7F3EA" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="700">#23,446</text>
+  <text x="385" y="142" fill="#F7F3EA" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="700">#23,748</text>
 
   <!-- Tier Progress Bar -->
   <text x="175" y="166" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="8" font-weight="650" letter-spacing="0.4">2★ TIER PROGRESS  50%  (1401-1600)</text>
