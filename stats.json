@@ -1,11 +1,11 @@
 {
   "codeforces": {
     "handle": "Saptarshi_codes",
-    "rating": 1318,
-    "maxRating": 1383,
+    "rating": 1394,
+    "maxRating": 1394,
     "rank": "pupil",
     "maxRank": "pupil",
-    "solved": 49
+    "solved": 53
   },
   "codechef": {
     "handle": "saptarshi010",
@@ -20,10 +20,10 @@
     "handle": "saptarshi_codes",
     "rating": 1805,
     "contestRank": 73063,
-    "rank": 441074,
-    "solved": 341,
-    "easy": 128,
-    "medium": 173,
+    "rank": 433292,
+    "solved": 349,
+    "easy": 131,
+    "medium": 178,
     "hard": 40
   }
 }
