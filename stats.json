@@ -18,12 +18,12 @@
   },
   "leetcode": {
     "handle": "saptarshi_codes",
-    "rating": 1805,
-    "contestRank": 73063,
-    "rank": 423699,
-    "solved": 349,
+    "rating": null,
+    "contestRank": null,
+    "rank": 421980,
+    "solved": 350,
     "easy": 131,
-    "medium": 178,
+    "medium": 179,
     "hard": 40
   }
 }
